@@ -1,0 +1,20 @@
+[
+  {
+    "id": "track_infinity",
+    "name": "Infinity Loop",
+    "description": "A figure-eight that never ends.",
+    "pointsPerLoop": 100,
+    "stages": [
+      { "stage": 1,  "requiredScore": 200 },
+      { "stage": 2,  "requiredScore": 400 },
+      { "stage": 3,  "requiredScore": 800 },
+      { "stage": 4,  "requiredScore": 1600 },
+      { "stage": 5,  "requiredScore": 3200 },
+      { "stage": 6,  "requiredScore": 6400 },
+      { "stage": 7,  "requiredScore": 12800 },
+      { "stage": 8,  "requiredScore": 25600 },
+      { "stage": 9,  "requiredScore": 51200 },
+      { "stage": 10, "requiredScore": 102400 }
+    ]
+  }
+]

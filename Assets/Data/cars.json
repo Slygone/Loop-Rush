@@ -1,0 +1,11 @@
+[
+  {
+    "id": "car_starter",
+    "name": "Starter Kart",
+    "description": "A basic but reliable kart.",
+    "topSpeed": 120.0,
+    "acceleration": 8.0,
+    "fuel": 100.0,
+    "fuelConsumption": 1.5
+  }
+]

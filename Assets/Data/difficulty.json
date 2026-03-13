@@ -1,0 +1,10 @@
+[
+  {
+    "id": "difficulty_normal",
+    "name": "Normal",
+    "description": "Standard challenge.",
+    "scoreMultiplier": 1.0,
+    "fuelDrainMultiplier": 1.0,
+    "speedMultiplier": 1.0
+  }
+]
