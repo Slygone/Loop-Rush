@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dda7d7523209b204ba8a32ffa8e63f98
+timeCreated: 1486324541
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 85104
+  packageName: Toon Vehicles
+  packageVersion: 1.4
+  assetPath: Assets/Toon Vehicles/Scenes/Demo_Scene_2.unity
+  uploadId: 402712
